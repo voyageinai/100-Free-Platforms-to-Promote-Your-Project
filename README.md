@@ -15,7 +15,7 @@ The aim of this repository is simple: to provide a go-to resource for makers who
 
 ## 🚧 Current Progress
 
-We've found **61 platforms** so far! We're still on the hunt for more to reach our goal of 100. If you know of any other platforms, feel free to contribute.
+We've found **62 platforms** so far! We're still on the hunt for more to reach our goal of 100. If you know of any other platforms, feel free to contribute.
 
 ## 🔗 Contribute
 
@@ -86,3 +86,4 @@ If you know of any other platforms where makers can post their projects for free
 | 59  | [gptacademy](https://gptacademy.co/)                                                                                    | Free & Paid | Website   | [Submit](https://www.gptacademy.co/)                                                                          |
 | 60  | [Dang.ai AI Tools](https://dang.ai/)                                                                                    | Free + Paid | Website   | [Submit](https://dang.ai/)                                                                                    |
 | 61  | [ChatGPT Demo](https://chatgptdemo.com/)                                                                                | Free + Paid | Website   | [Submit](https://chatgptdemo.com/sponsorshipoptions/)                                                         |
+| 62  | [BotsTest](https://botstest.com/) | Free & Paid | Website   | [Submit](https://botstest.com/submit/) |
